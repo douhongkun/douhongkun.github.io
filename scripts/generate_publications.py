@@ -48,6 +48,16 @@ pubs = [
         excerpt="Solving diffusion inverse problems with forward passes only. AAAI 2026.",
     ),
     dict(
+        slug="2026-emnlp-ticd",
+        year=2026, month=10, day=20,
+        first=0, tier=85,
+        category="conferences",
+        title="TICD: Time-Aware Internal Contrastive Decoding for Enhancing Factuality in Diffusion Language Models",
+        venue="Conference on Empirical Methods in Natural Language Processing (EMNLP) — Findings",
+        citation='Chen, Z., <strong>Dou, H.</strong>, You, M., Deng, Y., Li, J. (2026). &quot;TICD: Time-Aware Internal Contrastive Decoding for Enhancing Factuality in Diffusion Language Models.&quot; <i>EMNLP Findings</i>.',
+        excerpt="Time-aware internal contrastive decoding for enhancing factuality in diffusion language models. EMNLP 2026 Findings.",
+    ),
+    dict(
         slug="2026-tip-global-modeling",
         year=2026, month=1, day=1,
         first=0, tier=90,
