@@ -21,6 +21,7 @@ My research focuses on **deep generative models**—especially diffusion and flo
 
 - First-author papers in **IEEE TPAMI**, **IEEE TIP**, **IEEE TNNLS**, **ICML**, **ICLR**, **AAAI**, etc.; recent work also appears in **EMNLP Findings**.
 - Collaboration with **Huawei 2012 Labs** on generative AI for meteorological reconstruction and forecasting (integrated into the Pangu weather model).
+- Area Chair for **ICLR 2027** and **ICML 2027**.
 - Reviewer / PC member for ICLR, NeurIPS, ICML, AAAI, CVPR, ECCV.
 
 ## Honors & Awards
