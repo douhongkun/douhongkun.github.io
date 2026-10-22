@@ -26,5 +26,6 @@ package-lock.json
 .tools/
 preview/
 *.pdf
+!files/CV_Dou_Hongkun.pdf
 resume_extracted*.txt
 resume_page_*.png
