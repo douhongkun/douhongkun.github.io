@@ -7,18 +7,17 @@ author_profile: true
 
 {% include base_path %}
 
-Overview
-======
+## Overview
+
 My work centers on making deep generative models **more controllable, efficient, and scientifically useful**—from guided diffusion sampling and inverse problems, to post-training and enhancement of **diffusion large language models**, weather field reconstruction, and biological sequence design.
 
-Research Themes
-======
+## Research Themes
+
 - Controllable generation & alignment for diffusion / flow models
 - Post-training, guidance, and capability enhancement for diffusion LLMs
 - Generative AI for Science (meteorology, DNA / protein design)
 
-Projects
-======
+## Projects
 
 ### Controllable Generation of Masked Diffusion Models
 **May 2025 – Present**

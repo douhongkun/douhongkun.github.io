@@ -34,7 +34,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL
-  googlescholar    : # URL - add your Google Scholar profile if available
+  googlescholar    : "https://scholar.google.com/citations?user=pSNEkEwAAAAJ&hl=en"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : # URL
@@ -50,7 +50,7 @@ author:
   bitbucket        : # Username
   codepen          : # Username
   dribbble         : # Username
-  github           : # Username - add your GitHub username if available
+  github           : "douhongkun"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name
 
