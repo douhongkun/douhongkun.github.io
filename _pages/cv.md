@@ -50,7 +50,8 @@ Selected first-author papers; see the [full publication list](/publications/) fo
 ## Academic Service
 
 - **Area Chair**: ICLR 2027, ICML 2027
-- **Reviewer / Program Committee member**: ICLR, NeurIPS, ICML, AAAI, CVPR, ECCV
+- **Journal Reviewer**: IEEE TIP, IEEE TMC
+- **Conference Reviewer / Program Committee member**: ICLR, NeurIPS, ICML, AAAI, CVPR, ECCV
 
 ## Contact
 
